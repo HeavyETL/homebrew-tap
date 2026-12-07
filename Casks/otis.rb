@@ -1,6 +1,6 @@
 cask "otis" do
-  version "0.0.0"
-  sha256 "061aca4b6046f7d4185936009455f49207813e5d1c8f8b915f476e83dd01108f"
+  version "0.0.1"
+  sha256 "61662f64cc304292a7901f542db782ed72e71f6b4f7f3968eab3ac314a0fe992"
 
   url "https://github.com/HeavyETL/otis-releases/releases/download/v#{version}/Otis-#{version}-macos-arm64.dmg"
   name "Otis"
